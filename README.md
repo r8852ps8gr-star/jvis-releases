@@ -2,7 +2,7 @@
 
 **JVIS records what you do in Claude Code (what, why and how) project by project, on its own.** Each ticket gets its own Claude Code session, branch and worktree, so the work stays separate. JVIS also turns that record into views you can manage from: status, schedule, risks and a weekly report.
 
-Free to download and use. For people who already use Claude Code. Mac (Apple Silicon) · Windows (preview). English and 한국어.
+Free to download and use. For people who already use Claude Code. Mac (Apple Silicon). English and 한국어. Windows is not available for download for now.
 
 **[⬇ Download the latest release](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest)** · [한국어](#한국어)
 
@@ -32,19 +32,19 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 
 ## Install
 
-| | Mac | Windows (preview) |
-|---|---|---|
-| OS | Apple Silicon (M1 or later), macOS 13+ | Windows 10 / 11, x64 |
-| File | `JVIS-…-mac-electron.zip` | `JVIS-v2-…-windows-setup.exe` |
-| You need | git, [Claude Code](https://docs.anthropic.com/en/docs/claude-code), a Claude subscription | Git for Windows, Claude Code, a Claude subscription |
+| | Mac |
+|---|---|
+| OS | Apple Silicon (M1 or later), macOS 13+ |
+| File | `JVIS-…-mac-electron.zip` |
+| You need | git, [Claude Code](https://docs.anthropic.com/en/docs/claude-code), a Claude subscription |
 
-1. Download the file for your OS from **[Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest)**.
-2. Mac: unzip it and move `JVIS.app` to Applications. The app is notarized by Apple. Windows: run the setup file. It installs for your account only.
+1. Download the Mac zip from **[Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest)**.
+2. Unzip it and move `JVIS.app` to Applications. The app is notarized by Apple.
 3. The first time, JVIS asks for a data folder. Then its Setup screen checks git, Claude Code and your Claude sign-in.
 
 To update: ⚙ › Settings › JVIS settings › App version › Check.
 
-The full install guide (Mac and Windows) comes with each download.
+The full install guide comes with each download.
 
 ---
 
@@ -52,7 +52,7 @@ The full install guide (Mac and Windows) comes with each download.
 
 **JVIS 는 Claude Code 로 일하면 무엇을 왜 어떻게 했는지가 프로젝트(티켓)별로 저절로 남는 데스크톱 앱입니다.** 티켓마다 Claude Code 세션 · 브랜치 · 작업 폴더가 따로 열려서 일이 섞이지 않습니다. 쌓인 기록으로 진행 · 일정 · 위험 · 주간 보고 화면을 만듭니다.
 
-Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon) · Windows (미리보기). 화면은 영어 · 한국어.
+Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon). 화면은 영어 · 한국어. Windows 판은 지금은 내려받을 수 없습니다.
 
 - **항상 사람이 최종 승인을 합니다**: 일은 Claude 가 하지만 중요한 단계(설계 선택 · 테스트 통과 · 배포)는 사람이 승인해야 넘어갑니다.
 - **묻지 않고 기록**: 훅이 요청 · 도구 · 바뀐 파일 · 커밋 · 배포를 프로젝트별로 저장합니다. 다음 세션은 그 기록에서 시작합니다.
@@ -63,7 +63,7 @@ Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon)
 - **연결**: Git 저장소 · GitHub · Bitbucket Server(PR) · Jira · Confluence, DB · HTTP API 읽기 전용 수집을 카드로 붙입니다. 토큰은 OS 키체인에 넣습니다.
 - **Salesforce (선택)**: org 카드를 넣으면 org 에서 받기 · Org Diff · 단계별 배포 · SOQL Collector 가 나타납니다.
 
-**설치**: [Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest) 에서 내 OS 파일을 받습니다. Mac 은 압축을 풀어 `JVIS.app` 을 응용 프로그램 폴더로 옮기고, Windows 는 설치 파일을 실행합니다. 처음 열면 데이터 폴더를 묻고, 셋업 화면이 git · Claude Code · Claude 로그인을 확인합니다. 자세한 설치 안내는 내려받는 파일에 같이 들어 있습니다.
+**설치**: [Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest) 에서 Mac zip 을 받아 압축을 풀고 `JVIS.app` 을 응용 프로그램 폴더로 옮깁니다. 처음 열면 데이터 폴더를 묻고, 셋업 화면이 git · Claude Code · Claude 로그인을 확인합니다. 자세한 설치 안내는 내려받는 파일에 같이 들어 있습니다.
 
 ---
 

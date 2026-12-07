@@ -12,6 +12,7 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 
 ## What it does
 
+- **A person always gives the final approval.** Claude does the work, but every step that matters (a design choice, a test sign-off, a deploy) waits for you to approve it.
 - **Records without asking.** Claude Code hooks save each request, tool call, changed file, commit and deploy under the project (ticket) they belong to. The next session starts from that record, not from scratch.
 - **One session per ticket.** `jvis open <ticket>` starts Claude Code with the ticket's requirement, state and past decisions, on its own branch and worktree.
 - **PM View.** Progress, schedule, due risks, cost and a weekly report for every open ticket, built from the record.
@@ -53,6 +54,7 @@ The full install guide (Mac and Windows) comes with each download.
 
 Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon) · Windows (미리보기). 화면은 영어 · 한국어.
 
+- **항상 사람이 최종 승인을 합니다**: 일은 Claude 가 하지만 중요한 단계(설계 선택 · 테스트 통과 · 배포)는 사람이 승인해야 넘어갑니다.
 - **묻지 않고 기록**: 훅이 요청 · 도구 · 바뀐 파일 · 커밋 · 배포를 프로젝트별로 저장합니다. 다음 세션은 그 기록에서 시작합니다.
 - **티켓마다 세션 하나**: `jvis open <티켓>` 으로 요구사항 · 상태 · 지난 결정을 가지고 Claude Code 를 엽니다.
 - **PM View**: 열린 티켓 전체의 진행 · 일정 · 마감 위험 · 비용 · 주간 보고를 보여 줍니다.

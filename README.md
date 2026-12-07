@@ -1,2 +1,72 @@
-# jvis-releases
-JVIS 배포 파일 (Mac · Windows). 소스 없음
+# JVIS — a desktop workspace for Claude Code
+
+**JVIS records what you do in Claude Code (what, why and how) project by project, on its own.** Each ticket gets its own Claude Code session, branch and worktree, so the work stays separate. JVIS also turns that record into views you can manage from: status, schedule, risks and a weekly report.
+
+Free to download and use. For people who already use Claude Code. Mac (Apple Silicon) · Windows (preview). English and 한국어.
+
+**[⬇ Download the latest release](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest)** · [한국어](#한국어)
+
+![The PMJV chat on the left, the whiteboard it filled on the right](docs/img/whiteboard.jpeg)
+
+<sub>Every screenshot comes from a demo workspace with a made-up company and tickets.</sub>
+
+## What it does
+
+- **Records without asking.** Claude Code hooks save each request, tool call, changed file, commit and deploy under the project (ticket) they belong to. The next session starts from that record, not from scratch.
+- **One session per ticket.** `jvis open <ticket>` starts Claude Code with the ticket's requirement, state and past decisions, on its own branch and worktree.
+- **PM View.** Progress, schedule, due risks, cost and a weekly report for every open ticket, built from the record.
+- **PMJV and the whiteboard.** A Claude session above the ticket sessions. It reads every ticket's record and draws comparisons, charts and process maps on a whiteboard while you talk. It does not edit code itself.
+- **Your Claude, your machine.** The app and engine never call a model on their own. Models run only in the Claude Code sessions you open, on your own Claude subscription. Data stays in a local folder (SQLite plus Markdown per project).
+- **Connect.** Git repositories, GitHub and Bitbucket Server (PRs), Jira and Confluence, and read-only collection from databases and HTTP APIs, each as a card. Tokens go into the OS keychain.
+- **Salesforce (optional).** Add a Salesforce org card and you get org retrieve, Org Diff (your commit compared with each org), staged deploys and a SOQL Collector. Without a card these screens stay hidden.
+- **`jvis` CLI.** `jvis ls`, `jvis state`, `jvis week` and more, from the terminal or from inside a session.
+
+![PM View with demo tickets](docs/img/pm-view.jpeg)
+
+![A ticket session: questions, results and approval, with the ticket panel on the right](docs/img/session.jpeg)
+
+![Schedule view](docs/img/schedule.jpeg)
+
+![Org Diff: your commit compared with each Salesforce org](docs/img/org-diff.jpeg)
+
+## Install
+
+| | Mac | Windows (preview) |
+|---|---|---|
+| OS | Apple Silicon (M1 or later), macOS 13+ | Windows 10 / 11, x64 |
+| File | `JVIS-…-mac-electron.zip` | `JVIS-v2-…-windows-setup.exe` |
+| You need | git, [Claude Code](https://docs.anthropic.com/en/docs/claude-code), a Claude subscription | Git for Windows, Claude Code, a Claude subscription |
+
+1. Download the file for your OS from **[Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest)**.
+2. Mac: unzip it and move `JVIS.app` to Applications. The app is notarized by Apple. Windows: run the setup file. It installs for your account only.
+3. The first time, JVIS asks for a data folder. Then its Setup screen checks git, Claude Code and your Claude sign-in.
+
+To update: ⚙ › Settings › JVIS settings › App version › Check.
+
+The full install guide (Mac and Windows) comes with each download.
+
+---
+
+## 한국어
+
+**JVIS 는 Claude Code 로 일하면 무엇을 왜 어떻게 했는지가 프로젝트(티켓)별로 저절로 남는 데스크톱 앱입니다.** 티켓마다 Claude Code 세션 · 브랜치 · 작업 폴더가 따로 열려서 일이 섞이지 않습니다. 쌓인 기록으로 진행 · 일정 · 위험 · 주간 보고 화면을 만듭니다.
+
+Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon) · Windows (미리보기). 화면은 영어 · 한국어.
+
+- **묻지 않고 기록**: 훅이 요청 · 도구 · 바뀐 파일 · 커밋 · 배포를 프로젝트별로 저장합니다. 다음 세션은 그 기록에서 시작합니다.
+- **티켓마다 세션 하나**: `jvis open <티켓>` 으로 요구사항 · 상태 · 지난 결정을 가지고 Claude Code 를 엽니다.
+- **PM View**: 열린 티켓 전체의 진행 · 일정 · 마감 위험 · 비용 · 주간 보고를 보여 줍니다.
+- **PMJV 와 화이트보드**: 티켓 세션들 위에서 기록을 읽고, 대화하는 동안 비교표 · 차트 · 흐름도를 화이트보드에 그립니다.
+- **내 Claude, 내 컴퓨터**: 앱과 엔진은 모델을 스스로 부르지 않습니다. 모델은 사용자가 연 Claude Code 세션에서만, 사용자의 Claude 구독으로 돕니다. 데이터는 로컬 폴더에 남습니다.
+- **연결**: Git 저장소 · GitHub · Bitbucket Server(PR) · Jira · Confluence, DB · HTTP API 읽기 전용 수집을 카드로 붙입니다. 토큰은 OS 키체인에 넣습니다.
+- **Salesforce (선택)**: org 카드를 넣으면 org 에서 받기 · Org Diff · 단계별 배포 · SOQL Collector 가 나타납니다.
+
+**설치**: [Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest) 에서 내 OS 파일을 받습니다. Mac 은 압축을 풀어 `JVIS.app` 을 응용 프로그램 폴더로 옮기고, Windows 는 설치 파일을 실행합니다. 처음 열면 데이터 폴더를 묻고, 셋업 화면이 git · Claude Code · Claude 로그인을 확인합니다. 자세한 설치 안내는 내려받는 파일에 같이 들어 있습니다.
+
+---
+
+JVIS is a personal project by Kyungjun Seo. It is not made by or affiliated with Anthropic. Claude and Claude Code are trademarks of Anthropic.
+
+**License:** free for anyone to download and use. Redistribution and reverse engineering are not allowed. The full terms are in LICENSE.md in each download. Source is not public.
+
+누구나 무료로 받아 쓸 수 있습니다. 재배포와 역설계는 허락하지 않습니다. 전체 조건은 내려받는 파일의 LICENSE.md 에 있습니다.

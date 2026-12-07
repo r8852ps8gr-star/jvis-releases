@@ -6,9 +6,10 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 
 **[⬇ Download the latest release](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest)** · [한국어](#한국어)
 
-![The whiteboard: a ticket's pricing flow as-is and to-be, with the new step and where each path stops](docs/img/whiteboard-asis-tobe.jpeg)
+![Asking PMJV in the middle, the as-is / to-be process it drew on the whiteboard on the right](docs/img/pmjv-whiteboard.jpeg)
 
-<sub>Every screenshot comes from a demo workspace with a made-up company and tickets.</sub>
+<sub>Ask PMJV (middle). It reads the ticket's records and draws the as-is and to-be process on the whiteboard (right): what is new and where each path stops.</sub>
+
 
 ## What it does
 
@@ -22,9 +23,13 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 - **Salesforce (optional).** Add a Salesforce org card and you get org retrieve, Org Diff (your commit compared with each org), staged deploys and a SOQL Collector. Without a card these screens stay hidden.
 - **`jvis` CLI.** `jvis ls`, `jvis state`, `jvis week` and more, from the terminal or from inside a session.
 
+<sub>Every screenshot comes from a demo workspace with a made-up company and tickets.</sub>
+
 ![PM View with demo tickets](docs/img/pm-view.jpeg)
 
-![A ticket session: questions, results and approval, with the ticket panel on the right](docs/img/session.jpeg)
+![A project chat: a ticket's Claude Code session with questions, results and approval, with the ticket panel on the right](docs/img/session.jpeg)
+
+<sub>Chat in a project (ticket). Claude asks, builds and tests in the ticket's own session; you approve each step. The ticket panel on the right fills from the record.</sub>
 
 ![Schedule view](docs/img/schedule.jpeg)
 

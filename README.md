@@ -69,6 +69,6 @@ Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon)
 
 JVIS is a personal project by Kyungjun Seo. It is not made by or affiliated with Anthropic. Claude and Claude Code are trademarks of Anthropic.
 
-**License:** free for anyone to download and use. Redistribution and reverse engineering are not allowed. The full terms are in LICENSE.md in each download. Source is not public.
+**License:** free for anyone to download and use. Redistribution and reverse engineering are not allowed. The full terms are in [LICENSE.md](LICENSE.md). Source is not public.
 
-누구나 무료로 받아 쓸 수 있습니다. 재배포와 역설계는 허락하지 않습니다. 전체 조건은 내려받는 파일의 LICENSE.md 에 있습니다.
+누구나 무료로 받아 쓸 수 있습니다. 재배포와 역설계는 허락하지 않습니다. 전체 조건은 [LICENSE.md](LICENSE.md) 에 있습니다.

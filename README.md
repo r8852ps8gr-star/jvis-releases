@@ -27,9 +27,9 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 
 ![PM View with demo tickets](docs/img/pm-view.jpeg)
 
-![A project chat: a ticket's Claude Code session with questions, results and approval, with the ticket panel on the right](docs/img/session.jpeg)
+![A project chat in the middle with PMJV pinned beside it, and the ticket panel on the right](docs/img/session-pmjv.jpeg)
 
-<sub>Chat in a project (ticket). Claude asks, builds and tests in the ticket's own session; you approve each step. The ticket panel on the right fills from the record.</sub>
+<sub>Chat in a project (ticket) with PMJV pinned beside it. Claude asks, builds and tests in the ticket's own session, and you approve each step. PMJV reads the same records and tells you what is still open before you approve. The ticket panel on the right fills from the record.</sub>
 
 ![Schedule view](docs/img/schedule.jpeg)
 

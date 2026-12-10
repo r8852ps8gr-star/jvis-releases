@@ -48,7 +48,7 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 | File | `JVIS-…-mac-electron.zip` |
 | You need | git, [Claude Code](https://docs.anthropic.com/en/docs/claude-code), a Claude subscription |
 
-1. Download from **[Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest)**: the Mac zip, or `JVIS-v2-<version>-windows-setup.exe` on Windows.
+1. Download from **[Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest)**: the Mac zip, or `JVIS-v2-<version>-windows-setup.exe` on Windows. Mac and Windows are released on their own, so the latest release may hold only one of the two files: if yours is not there, take the newest one that has it from [all releases](https://github.com/r8852ps8gr-star/jvis-releases/releases). The Windows file is much smaller because it has no voice mode.
 2. Mac: unzip it and move `JVIS.app` to Applications. The app is notarized by Apple.
    Windows: run the setup file. It installs for your account only. If 「Windows protected your PC」 appears, choose More info › Run anyway (the installer is not signed by a public authority).
 3. The first time, JVIS asks for a data folder. Then its Setup screen checks git, Claude Code and your Claude sign-in.
@@ -75,7 +75,7 @@ Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon)
 - **연결**: Git 저장소 · GitHub · Bitbucket Server(PR) · Jira · Confluence, DB · HTTP API 읽기 전용 수집을 카드로 붙입니다. 토큰은 OS 키체인에 넣습니다.
 - **Salesforce (선택)**: org 카드를 넣으면 org 에서 받기 · Org Diff · 단계별 배포 · SOQL Collector 가 나타납니다.
 
-**설치**: [Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest) 에서 받습니다. Mac 은 zip 을 풀고 `JVIS.app` 을 응용 프로그램 폴더로 옮깁니다. Windows 는 `windows-setup.exe` 를 실행합니다(이 계정에만 설치). 「Windows 의 PC 보호」 창이 뜨면 「추가 정보」 › 「실행」을 누릅니다. 처음 열면 데이터 폴더를 묻고, 셋업 화면이 git · Claude Code · Claude 로그인을 확인합니다. 자세한 설치 안내는 내려받는 파일에 같이 들어 있습니다.
+**설치**: [Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest) 에서 받습니다. Mac 과 Windows 는 따로 나오므로 최신 릴리스에 한쪽 파일만 있을 수 있습니다. 내 파일이 없으면 [전체 릴리스](https://github.com/r8852ps8gr-star/jvis-releases/releases)에서 그 파일이 붙은 가장 새 것을 받습니다. Windows 파일은 음성 모드가 없어 훨씬 작습니다. Mac 은 zip 을 풀고 `JVIS.app` 을 응용 프로그램 폴더로 옮깁니다. Windows 는 `windows-setup.exe` 를 실행합니다(이 계정에만 설치). 「Windows 의 PC 보호」 창이 뜨면 「추가 정보」 › 「실행」을 누릅니다. 처음 열면 데이터 폴더를 묻고, 셋업 화면이 git · Claude Code · Claude 로그인을 확인합니다. 자세한 설치 안내는 내려받는 파일에 같이 들어 있습니다.
 
 ---
 

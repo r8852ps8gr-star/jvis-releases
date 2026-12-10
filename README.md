@@ -18,6 +18,7 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 - **One session per ticket.** `jvis open <ticket>` starts Claude Code with the ticket's requirement, state and past decisions, on its own branch and worktree.
 - **PM View.** Progress, schedule, due risks, cost and a weekly report for every open ticket, built from the record.
 - **PMJV and the whiteboard.** A Claude session above the ticket sessions. It reads every ticket's record and draws on a whiteboard while you talk: as-is and to-be process flows (what is new, where each path stops), comparisons and charts. It does not edit code itself.
+- **Voice mode (Mac only).** PMJV's face floats in a corner of the screen, over whatever app you are in. Ask out loud and it answers out loud, in a voice built into the app, and opens the whiteboard when you press the face. Speech is recognized and the voice is made on your Mac: no sound leaves it, only the text of your question goes to Claude. "Hear only my voice" lets you enroll your voice so other voices in the room are not taken as questions. Not available on Windows yet.
 - **Your Claude, your machine.** The app and engine never call a model on their own. Models run only in the Claude Code sessions you open, on your own Claude subscription. Data stays in a local folder (SQLite plus Markdown per project).
 - **Connect.** Git repositories, GitHub and Bitbucket Server (PRs), Jira and Confluence, and read-only collection from databases and HTTP APIs, each as a card. Tokens go into the OS keychain.
 - **Salesforce (optional).** Add a Salesforce org card and you get org retrieve, Org Diff (your commit compared with each org), staged deploys and a SOQL Collector. Without a card these screens stay hidden.
@@ -65,6 +66,7 @@ Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon)
 - **티켓마다 세션 하나**: `jvis open <티켓>` 으로 요구사항 · 상태 · 지난 결정을 가지고 Claude Code 를 엽니다.
 - **PM View**: 열린 티켓 전체의 진행 · 일정 · 마감 위험 · 비용 · 주간 보고를 보여 줍니다.
 - **PMJV 와 화이트보드**: 티켓 세션들 위에서 기록을 읽고, 대화하는 동안 화이트보드에 그립니다: 현행(As-is)과 변경 후(To-be) 프로세스 흐름(새로 생기는 단계, 어디서 멈추는지), 비교표, 차트.
+- **음성 모드 (Mac 만)**: PMJV 얼굴이 화면 코너에, 쓰고 있는 다른 앱 위에 떠 있습니다. 말로 물으면 앱에 든 목소리로 답하고, 얼굴을 누르면 화이트보드가 펼쳐집니다. 말을 알아듣는 것과 목소리를 만드는 것 모두 이 Mac 안에서 합니다. 소리는 밖으로 나가지 않고, 질문 글만 Claude 로 갑니다. 「내 목소리만 듣기」로 목소리를 등록하면 주변의 다른 목소리는 질문으로 받지 않습니다. Windows 에서는 아직 쓸 수 없습니다.
 - **내 Claude, 내 컴퓨터**: 앱과 엔진은 모델을 스스로 부르지 않습니다. 모델은 사용자가 연 Claude Code 세션에서만, 사용자의 Claude 구독으로 돕니다. 데이터는 로컬 폴더에 남습니다.
 - **연결**: Git 저장소 · GitHub · Bitbucket Server(PR) · Jira · Confluence, DB · HTTP API 읽기 전용 수집을 카드로 붙입니다. 토큰은 OS 키체인에 넣습니다.
 - **Salesforce (선택)**: org 카드를 넣으면 org 에서 받기 · Org Diff · 단계별 배포 · SOQL Collector 가 나타납니다.

@@ -6,9 +6,20 @@ JVIS runs on your computer. There is no JVIS server and no JVIS account. The app
 
 ## What stays on your computer
 
-- **The work record.** Hooks in the Claude Code sessions you open from JVIS write down what happened in each one: what you asked, the tools that ran, the files that changed, commits and deployments. All of it goes into your workspace folder as a SQLite file and Markdown files. Nothing copies it anywhere else.
+- **The work record.** Hooks in the Claude Code sessions you open from JVIS write down what happened in each one: what you asked, the tools that ran, the files that changed, commits and deployments. All of it goes into your workspace folder as a SQLite file and Markdown files. JVIS does not copy it anywhere else.
 - **Tokens and passwords** for the things you connect. They go into the operating system's keychain (Keychain on macOS, Credential Manager on Windows), not into files.
 - **Your voice (Mac).** Speech is turned into text on the device, the answering voice is a model shipped inside the app, and the "only my voice" check runs on the device. Sound is not stored and is not sent.
+
+## What the work record holds
+
+- **From a session, what was done is written down, not what came back.** For each tool: its name and its target (a file path, a search term, the first 300 characters of a command). What the tool printed and the text written into files are not stored. Of a request only the first line is kept, of a commit the branch, id and title, of a deployment the result and its error lines.
+- **A password typed straight into a command stays in that text.** JVIS does not mask it.
+- **Claude Code keeps the whole conversation separately.** That record includes tool output. For an account you signed in to inside JVIS, it is under `accounts` in the workspace folder. How long it is kept follows Claude Code's settings.
+- **Collected rows.** When you run a database or HTTP query you set up, the rows that come back are stored. 30 days by default, up to 90 per query; the run history is kept 90 days.
+- **Mail and Outlook calendar entries.** 90 days. What you tied to a project stays.
+- **Everything else stays until you delete it.** Session records, project notes, files in project folders.
+- **JVIS does not encrypt these files.** It assumes disk encryption (FileVault, BitLocker) is on.
+- **You choose where the folder is.** Inside a synced folder (OneDrive, iCloud), that service copies it.
 
 ## What leaves, and only this
 
@@ -40,9 +51,20 @@ JVIS 는 내 컴퓨터에서 돕니다. JVIS 서버도 JVIS 계정도 없습니�
 
 ### 내 컴퓨터에 남는 것
 
-- **작업 기록.** JVIS 에서 연 Claude Code 세션의 훅이 그 세션에서 있었던 일을 적습니다: 요청한 것, 돌린 도구, 바뀐 파일, 커밋, 배포. 전부 업무환경 폴더에 SQLite 파일과 Markdown 파일로 들어갑니다. 다른 곳으로 복사하지 않습니다.
+- **작업 기록.** JVIS 에서 연 Claude Code 세션의 훅이 그 세션에서 있었던 일을 적습니다: 요청한 것, 돌린 도구, 바뀐 파일, 커밋, 배포. 전부 업무환경 폴더에 SQLite 파일과 Markdown 파일로 들어갑니다. JVIS 는 다른 곳으로 복사하지 않습니다.
 - **토큰과 비밀번호.** 연결한 곳의 것은 파일이 아니라 OS 키체인(macOS 키체인, Windows 자격 증명 관리자)에 넣습니다.
 - **목소리 (Mac).** 받아쓰기는 기기 안에서 하고, 답하는 목소리는 앱에 든 모델이며, 「내 목소리만 듣기」 확인도 기기 안에서 합니다. 소리는 저장하지도 보내지도 않습니다.
+
+### 작업 기록에 들어가는 것
+
+- **세션에서는 한 일만 적고, 돌아온 내용은 적지 않습니다.** 도구마다 이름과 대상(파일 경로, 찾은 말, 명령의 앞 300자)을 적습니다. 도구가 출력한 내용과 파일에 쓴 본문은 저장하지 않습니다. 요청은 첫 줄만, 커밋은 브랜치 · 번호 · 제목만, 배포는 결과와 오류 줄만 남깁니다.
+- **명령에 비밀번호를 직접 적으면 그 글자가 남습니다.** JVIS 는 가리지 않습니다.
+- **대화 전체는 Claude Code 가 따로 남깁니다.** 도구 출력까지 든 기록이고, JVIS 안에서 로그인한 계정이면 업무환경 폴더의 `accounts` 아래에 있습니다. 보관 기간은 Claude Code 설정을 따릅니다.
+- **수집한 행.** 직접 만든 DB · HTTP 조회를 돌리면 돌아온 행을 저장합니다. 기본 30일, 조회마다 최대 90일까지이고, 실행 기록은 90일입니다.
+- **메일과 Outlook 일정.** 90일. 프로젝트에 연결한 것은 남습니다.
+- **그 밖은 직접 지울 때까지 남습니다.** 세션 기록, 프로젝트 메모, 프로젝트 폴더의 파일.
+- **JVIS 는 이 파일들을 암호화하지 않습니다.** 디스크 암호화(FileVault, BitLocker)를 켜 두는 것을 전제로 합니다.
+- **폴더 위치는 직접 정합니다.** 동기화 폴더(OneDrive, iCloud) 안에 두면 그 서비스가 복사해 갑니다.
 
 ### 밖으로 나가는 것은 이것뿐입니다
 

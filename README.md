@@ -32,6 +32,10 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 
 <sub>Chat in a project (ticket) with PMJV pinned beside it. Claude asks, builds and tests in the ticket's own session, and you approve each step. PMJV reads the same records and tells you what is still open before you approve. The ticket panel on the right fills from the record.</sub>
 
+![Voice mode: PMJV's face in a corner of the screen with the spoken question beside it, and the whiteboard open below](docs/img/voice-mode.jpeg)
+
+<sub>Voice mode (Mac only). PMJV's face stays in a corner of the screen over other apps. The question you say shows beside it, the answer is read aloud, and pressing the face opens the whiteboard.</sub>
+
 ![Schedule view](docs/img/schedule.jpeg)
 
 ![Org Diff: your commit compared with each Salesforce org](docs/img/org-diff.jpeg)

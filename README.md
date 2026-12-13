@@ -40,6 +40,15 @@ Free to download and use. For people who already use Claude Code. Mac (Apple Sil
 
 ![Org Diff: your commit compared with each Salesforce org](docs/img/org-diff.jpeg)
 
+## How the work flows
+
+Two maps of what the system and Claude do and where a person decides, drawn for a Salesforce team. Click one to open it at full size.
+
+<a href="docs/img/process-pm.en.png"><img src="docs/img/process-pm.en.png" width="400" alt="How a PM manages many requests: intake and assignment in order, then monitoring, coordination, reporting and environment upkeep in parallel"></a>
+<a href="docs/img/process-ops.en.png"><img src="docs/img/process-ops.en.png" width="400" alt="From a production error back to a requirement: collect, detect, root cause, requirement handoff, prevention, and where each record is kept"></a>
+
+<sub>Left: how a PM handles many requests at once. Right: how an error in production comes back as the next requirement, and where each record is kept.</sub>
+
 ## Install
 
 | | Mac |
@@ -74,6 +83,11 @@ Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon)
 - **내 Claude, 내 컴퓨터**: 앱과 엔진은 모델을 스스로 부르지 않습니다. 모델은 사용자가 연 Claude Code 세션에서만, 사용자의 Claude 구독으로 돕니다. 데이터는 로컬 폴더에 남습니다.
 - **연결**: Git 저장소 · GitHub · Bitbucket Server(PR) · Jira · Confluence, DB · HTTP API 읽기 전용 수집을 카드로 붙입니다. 토큰은 OS 키체인에 넣습니다.
 - **Salesforce (선택)**: org 카드를 넣으면 org 에서 받기 · Org Diff · 단계별 배포 · SOQL Collector 가 나타납니다.
+
+**일의 흐름**: 시스템과 Claude 가 하는 일, 사람이 결정하는 자리를 Salesforce 팀 기준으로 그린 그림 두 장입니다. 누르면 크게 열립니다.
+
+<a href="docs/img/process-pm.ko.png"><img src="docs/img/process-pm.ko.png" width="400" alt="PM 이 여러 요청을 관리하는 흐름"></a>
+<a href="docs/img/process-ops.ko.png"><img src="docs/img/process-ops.ko.png" width="400" alt="운영에서 난 오류가 다시 요구사항이 되기까지"></a>
 
 **설치**: [Releases](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest) 에서 받습니다. Mac 과 Windows 파일이 같은 릴리스에 있습니다. Windows 파일은 음성 모드가 없어 훨씬 작습니다. Mac 은 zip 을 풀고 `JVIS.app` 을 응용 프로그램 폴더로 옮깁니다. Windows 는 `windows-setup.exe` 를 실행합니다(이 계정에만 설치). 「Windows 의 PC 보호」 창이 뜨면 「추가 정보」 › 「실행」을 누릅니다. 처음 열면 데이터 폴더를 묻고, 셋업 화면이 git · Claude Code · Claude 로그인을 확인합니다. 자세한 설치 안내는 내려받는 파일에 같이 들어 있습니다.
 

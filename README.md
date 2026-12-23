@@ -57,7 +57,7 @@ Two maps of what the system and Claude do and where a person decides, drawn for 
 
 **The newest release is for Mac only.** On Windows, get the previous release from the link above. The next Windows version comes in a later release.
 
-1. **Mac**: unzip the file and move the app in it to Applications, then open it. The app is notarized by Apple. In the first release under the new name the app in the zip is still called `JVIS.app`; it renames itself to `Ohrae.app` the first time you open it.
+1. **Mac**: unzip the file and move the app in it to Applications, then open it. The app is notarized by Apple.
 2. **Windows**: run the setup file. It installs for your account only. If 「Windows protected your PC」 appears, choose More info › Run anyway (the installer is not signed by a public authority).
 3. The first time, the app asks for a data folder. Then its Setup screen checks git, Claude Code and your Claude sign-in.
 
@@ -93,7 +93,7 @@ Claude Code 를 이미 쓰는 사람을 위한 앱입니다. Mac (Apple Silicon)
 **설치**
 
 - **가장 새 릴리스는 Mac 만 있습니다.** Windows 는 [이전 릴리스 2.0.261221-1637](https://github.com/r8852ps8gr-star/jvis-releases/releases/tag/v2.0.261221-1637) 에서 받습니다. 다음 Windows 판은 뒤의 릴리스에 나옵니다.
-- **Mac**: [최신 릴리스](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest) 에서 `Ohrae-…-mac-electron.zip` 을 받아 풀고, 안의 앱을 응용 프로그램 폴더로 옮겨 엽니다. 새 이름으로 나온 첫 릴리스는 zip 안의 앱 이름이 아직 `JVIS.app` 입니다. 처음 열면 스스로 `Ohrae.app` 으로 바뀝니다.
+- **Mac**: [최신 릴리스](https://github.com/r8852ps8gr-star/jvis-releases/releases/latest) 에서 `Ohrae-…-mac-electron.zip` 을 받아 풀고, 안의 앱을 응용 프로그램 폴더로 옮겨 엽니다.
 - **Windows**: [2.0.261221-1637](https://github.com/r8852ps8gr-star/jvis-releases/releases/tag/v2.0.261221-1637) 에서 `Ohrae-v2-…-windows-setup.exe` 를 받아 실행합니다(이 계정에만 설치). 「Windows 의 PC 보호」 창이 뜨면 「추가 정보」 › 「실행」을 누릅니다.
 - 처음 열면 데이터 폴더를 묻고, 셋업 화면이 git · Claude Code · Claude 로그인을 확인합니다. 자세한 설치 안내는 내려받는 파일에 같이 들어 있습니다.
 - **업데이트**: ⚙ › Ohrae 설정 › 앱 버전 › 버전 확인. JVIS 를 쓰고 있었다면 거기서 「업데이트」 를 누르면 Ohrae 로 바뀌고 데이터는 그대로입니다.

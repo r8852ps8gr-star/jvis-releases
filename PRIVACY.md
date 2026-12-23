@@ -25,7 +25,7 @@ Ohrae runs on your computer. There is no Ohrae server and no Ohrae account. The 
 
 | What | Where it goes | When |
 |---|---|---|
-| Your questions and the conversation. A picture of the window in front, only if you turned that on. The text and address of a site you put in with "Add to chat", and a picture of the screen if you drew on it or dragged an area | Anthropic, through the Claude Code you installed, on your own Claude account | When you ask |
+| Your questions and the conversation. A picture of the window in front, only if you turned that on. The text and address of a site you put in with "Add to chat", and a picture of the screen if you drew on it, dragged an area, or picked a section that has no text or is mostly pictures | Anthropic, through the Claude Code you installed, on your own Claude account | When you ask |
 | A look at the list of releases. Nothing about you or your computer is sent | GitHub | When you press "Check version" in settings, and when you download an update |
 | Requests for the code libraries, styles and fonts an HTML file names | The public code libraries and Google Fonts on a fixed list; any other address only after you allow it for that page | When you open such an HTML file in the app |
 | The ordinary browser requests of a site you open inside the app. Sign-ins there are erased when you quit the app | That site, and whatever that site loads | When you open a link |
@@ -72,7 +72,7 @@ Ohrae 는 내 컴퓨터에서 돕니다. Ohrae 서버도 Ohrae 계정도 없습�
 
 | 무엇 | 어디로 | 언제 |
 |---|---|---|
-| 질문과 대화. 켜 두었을 때만 앞에 있는 창의 그림. 「채팅에 넣기」로 넣은 사이트의 글과 주소, 그리거나 끌어서 잡았으면 화면 그림 | Anthropic — 직접 설치한 Claude Code 가 내 Claude 계정으로 보냅니다 | 물을 때 |
+| 질문과 대화. 켜 두었을 때만 앞에 있는 창의 그림. 「채팅에 넣기」로 넣은 사이트의 글과 주소, 그리거나 끌어서 잡았거나, 고른 섹션에 글이 없거나 그림이 많으면 화면 그림 | Anthropic — 직접 설치한 Claude Code 가 내 Claude 계정으로 보냅니다 | 물을 때 |
 | 릴리스 목록 조회. 나와 내 컴퓨터에 대한 것은 보내지 않습니다 | GitHub | 설정에서 「버전 확인」을 누를 때, 업데이트를 받을 때 |
 | HTML 파일이 적어 둔 코드 라이브러리 · 스타일 · 글꼴을 받는 요청 | 정해 둔 목록의 공개 코드 라이브러리와 Google Fonts. 그 밖의 주소는 그 쪽에서 직접 허용했을 때만 | 그런 HTML 파일을 앱에서 열 때 |
 | 링크를 눌러 앱 안에서 연 사이트에 가는 보통의 브라우저 요청. 거기서 한 로그인은 앱을 끄면 지워집니다 | 그 사이트와 그 사이트가 부르는 곳 | 링크를 열 때 |
